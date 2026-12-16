@@ -1,14 +1,98 @@
+<!--
+    Created by Alex Martinez-Cepeda
+    Copyright (c) 2026 Alex Martinez-Cepeda. All rights reserved.
+    Personal Website & Portfolio
+
+    This is the landing page for my personal website and portfolio.
+-->
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
-    <title>Home Page</title>
+    <link rel="stylesheet" href="styles.css" />
+    <title>Welcome | alxmcep</title>
   </head>
 
   <body>
-    <h1>Alex Martinez-Cepeda</h1>
-    <p>Coming soon...</p>
+    <!-- Navigation Bar Section-->
+    <nav class="navbar">
+      <div class="navbar__container">
+        <a href="/" id="navbar__logo">alxmcep</a>
+        <div class="navbar__toggle" id="mobile-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+        <ul class="navbar__menu">
+          <li class="navbar__item">
+            <a href="index.html" class="navbar__links">Home</a>
+          </li>
+          <li class="navbar__item">
+            <a href="projects.html" class="navbar__links">Projects</a>
+          </li>
+          <li class="navbar__item">
+            <a href="gallery.html" class="navbar__links">Gallery</a>
+          </li>
+          <li class="navbar__item">
+            <a href="about.html" class="navbar__links">About</a>
+          </li>
+          <li class="navbar__btn">
+            <a href="mailto:amartinezcepeda23@gmail.com" class="button">
+              Contact
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="main">
+      <div class="main__container">
+        <div class="main__content">
+          <h1 class="main__content-title">Hi, I'm Alex Martinez-Cepeda.</h1>
+          <p class="main__content-desc">
+            I'm a software engineer and photographer. I enjoy working on
+            projects that are both functional and visually appealing. (Although
+            this website has some work ahead of it.)
+            <br /><br />
+            This page is currently a work in progress, but feel free to check
+            out the links below for some of my work.
+          </p>
+          <a href="https://github.com/alxmcep" class="button" target="_blank">
+            GitHub.
+          </a>
+          <a
+            href="https://www.linkedin.com/in/alxmcep"
+            class="button"
+            target="_blank"
+          >
+            LinkedIn.
+          </a>
+          <a
+            href="https://app.joinhandshake.com/profiles/alxmcep"
+            class="button"
+            target="_blank"
+          >
+            Handshake.
+          </a>
+          <a
+            href="https://www.instagram.com/alxmcep"
+            class="button"
+            target="_blank"
+          >
+            Instagram.
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p class="footer__text">
+        &copy; 2026 Alex Martinez-Cepeda. All rights reserved.
+      </p>
+    </footer>
+
+    <script src="app.js"></script>
   </body>
 </html>
