@@ -4,6 +4,9 @@ Hello, I'm Alex! I am a self-driven learner who has recently been very dedicated
 
 I am currently pursuing my bachelor's in Computer Science on the Game Development track and am working on projects in classes like Software Engineering. After graduation, I am seeking a Master's degree in Computer Science with a focus on research in AI and Machine Learning.
 
+I also have a website you can visit [here](https://alxmcep.com). It's still a work in progress!
+
+If you are interested in seeing my resume, feel free to [contact me](https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=amartinezcepeda23@gmail.com&amp;su=Website%20Contact&amp;body=Hi%20Alex%2C%0A%0A).
 <!--
 **alxmcep/alxmcep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
